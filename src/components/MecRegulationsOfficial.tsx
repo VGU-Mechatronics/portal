@@ -402,7 +402,7 @@ export default function MecRegulationsOfficial({ darkMode, searchQuery = '' }: M
                             IELTS 6.0 + &ge; 80% Foundation ECTS
                           </div>
                           <p className="text-xs text-slate-500 dark:text-slate-400">
-                            Hold IELTS 6.0 and achieve at least 80% of the accumulated ECTS in the Foundation Semester by 15 August
+                            Hold IELTS 6.0 and achieve at least 80% of the accumulated ECTS in the Foundation Semester
                           </p>
                         </div>
                       </div>
@@ -417,13 +417,13 @@ export default function MecRegulationsOfficial({ darkMode, searchQuery = '' }: M
                       <div className="flex items-center gap-3 md:w-[46%] min-w-0 md:justify-end md:text-right">
                         <div className="min-w-0 order-2 md:order-1">
                           <div className="flex items-center md:justify-end gap-1.5">
-                            <span className="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400">Semester 2 Enrollment</span>
+                            <span className="text-[11px] font-semibold text-indigo-600 dark:text-indigo-400">Semester 1 Enrollment</span>
                             <span className="text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">
                               OUTCOME
                             </span>
                           </div>
                           <div className="text-sm font-bold text-indigo-600 dark:text-indigo-400 mt-1">
-                            Enroll in Semester 2
+                            Enroll in Semester 1
                           </div>
                           <p className="text-xs text-rose-600 dark:text-rose-400 font-medium">
                             If not met: Defer / gap year for 1 academic year

@@ -1839,7 +1839,7 @@ export default function App() {
                                 </div>
                                 <div className="flex items-center gap-2">
                                   <a
-                                    href="https://forms.gle/CkecUGbfnLmz5E5u6"
+                                    href="https://forms.gle/kJewzaqbpa6FtDqcA"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     id="stepback-register-link-btn"
@@ -2095,7 +2095,7 @@ export default function App() {
                                 </div>
                                 <div className="flex items-center gap-2">
                                   <a
-                                    href="https://forms.gle/CkecUGbfnLmz5E5u6"
+                                    href="https://forms.gle/kJewzaqbpa6FtDqcA"
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     id="retake-register-link-btn"
